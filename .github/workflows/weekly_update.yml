@@ -2,8 +2,8 @@ name: Weekly MHR Rankings Update
 
 on:
   schedule:
-    # Runs every Wednesday at 2:00 PM EST (19:00 UTC)
-    - cron: '0 19 * * 3'
+    # Runs every Wednesday at 2:23 PM EST (19:23 UTC)
+    - cron: '23 19 * * 3'
   workflow_dispatch: # Adds a one-click "Run workflow" button in GitHub
 
 permissions:
